@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerija - Veterinarska ordinacija "Srećne Šapice"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>
+                        <img src="slike/Logo.jpeg" alt="Logo" class="logo-img">
+                        Srećne Šapice
+                    </h1>
+                    <p>Veterinarska ordinacija</p>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="Pocetna.html">Početna</a></li>
+                        <li><a href="Usluge.html">Usluge</a></li>
+                        <li><a href="Galerija.html" class="active">Galerija</a></li>
+                        <li><a href="Nastim.html">Naš tim</a></li>
+                        <li><a href="Kontakt.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <section class="hero" style="padding: 60px 20px;">
+        <div class="container">
+            <h2>Galerija</h2>
+            <p>Pogledajte fotografije iz naše ordinacije</p>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="slider-container">
+                <div class="slider">
+                    <button class="slider-btn prev" onclick="changeSlide(-1)">‹</button>
+                    <button class="slider-btn next" onclick="changeSlide(1)">›</button>
+                    
+                    <div class="slider-wrapper">
+                        <div class="slide">
+                            <img src="slike/Slika4.jpg" alt="Ordinacija">
+                            <div class="slide-caption">
+                                <h3>Moderna veterinarska ordinacija</h3>
+                                <p>Opremljena najsavremenijom medicinskom opremom</p>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="slike/Slika5.jpg" alt="Pregled psa">
+                            <div class="slide-caption">
+                                <h3>Pregled pacijenata</h3>
+                                <p>Pažljiv i profesionalan pristup svakom ljubimcu</p>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="slike/Slika6.jpg" alt="Veterinar sa mačkom">
+                            <div class="slide-caption">
+                                <h3>Nega mačaka</h3>
+                                <p>Specijalizovani tretmani za mačke</p>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="slike/Slika7.jpg" alt="Operaciona sala">
+                            <div class="slide-caption">
+                                <h3>Operaciona sala</h3>
+                                <p>Sterilno okruženje za sve hirurške intervencije</p>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="slike/Slika8.jpg" alt="Vakcinacija">
+                            <div class="slide-caption">
+                                <h3>Vakcinacija</h3>
+                                <p>Redovna vakcinacija po protokolu</p>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="slike/Slika9.webp" alt="Tim veterinara">
+                            <div class="slide-caption">
+                                <h3>Naš stručni tim</h3>
+                                <p>Iskusni veterinari sa ljubavlju prema životinjama</p>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="slike/Slika10.jpg" alt="Čekaonica">
+                            <div class="slide-caption">
+                                <h3>Prijatna čekaonica</h3>
+                                <p>Komforni prostor za vas i vaše ljubimce</p>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="slike/Slika11.jpg" alt="Dijagnostika">
+                            <div class="slide-caption">
+                                <h3>Savremena dijagnostika</h3>
+                                <p>RTG, ultrazvuk i laboratorijska oprema</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-dots">
+                    <span class="dot active" onclick="goToSlide(0)"></span>
+                    <span class="dot" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                    <span class="dot" onclick="goToSlide(3)"></span>
+                    <span class="dot" onclick="goToSlide(4)"></span>
+                    <span class="dot" onclick="goToSlide(5)"></span>
+                    <span class="dot" onclick="goToSlide(6)"></span>
+                    <span class="dot" onclick="goToSlide(7)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="background-color: #f4f4f4; padding: 40px 20px;">
+        <div class="container" style="max-width: 800px; text-align: center;">
+            <h3 style="color: #2c5f2d; margin-bottom: 1rem;">Posetite nas</h3>
+            <p>Naša ordinacija je otvorena svakim danom i spremna da zbrine vaše ljubimce. Zakažite svoj pregled već danas!</p>
+            <a href="Kontakt.html" class="btn" style="margin-top: 1.5rem;">Zakažite pregled</a>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kontakt informacije</h3>
+                    <ul>
+                        <li>📍 Kralja Petra 15, Kragujevac</li>
+                        <li>📞 034/123-456</li>
+                        <li>📱 064/123-4567</li>
+                        <li>✉️ info@srecnesapice.rs</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Radno vreme</h3>
+                    <ul>
+                        <li>Ponedeljak - Petak: 08:00 - 20:00</li>
+                        <li>Subota: 09:00 - 15:00</li>
+                        <li>Nedelja: 09:00 - 15:00</li>
+                        <li>Hitni slučajevi: 24/7</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <div class="quick-links">
+                        <h4>Najčešće posećene stranice</h4>
+                        <ul>
+                            <li><a href="Usluge.html">Usluge</a></li>
+                            <li><a href="Kontakt.html">Kontakt</a></li>
+                            <li><a href="Galerija.html">Galerija</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Veterinarska ordinacija "Srećne Šapice". Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+        const totalSlides = slides.length;
+
+        function showSlide(n) {
+            if (n >= totalSlides) {
+                currentSlide = 0;
+            } else if (n < 0) {
+                currentSlide = totalSlides - 1;
+            } else {
+                currentSlide = n;
+            }
+
+            const offset = -currentSlide * 100;
+            document.querySelector('.slider-wrapper').style.transform = "translateX(" + offset + "%)";
+
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[currentSlide].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            showSlide(currentSlide + direction);
+        }
+
+        function goToSlide(n) {
+            showSlide(n);
+        }
+
+        setInterval(() => {
+            changeSlide(1);
+        }, 7000);
+    </script>
+</body>
+</html>

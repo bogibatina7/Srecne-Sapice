@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Veterinarska ordinacija "Srećne Šapice"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>
+                        <img src="slike/Logo.jpeg" alt="Logo" class="logo-img">
+                        Srećne Šapice
+                    </h1>
+                    <p>Veterinarska ordinacija</p>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="Pocetna.html">Početna</a></li>
+                        <li><a href="Usluge.html">Usluge</a></li>
+                        <li><a href="Galerija.html">Galerija</a></li>
+                        <li><a href="Nastim.html">Naš tim</a></li>
+                        <li><a href="Kontakt.html" class="active">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 60px 20px;">
+        <div class="container">
+            <h2>Kontaktirajte nas</h2>
+            <p>Zakažite pregled ili nam postavite pitanje</p>
+        </div>
+    </section>
+
+    <section style="padding: 60px 20px;">
+        <div class="container">
+            <div class="kontakt-wrapper">
+                <div class="kontakt-info">
+                    <h3>Informacije</h3>
+                    
+                    <div class="info-item">
+                        <div>
+                            <strong>Adresa:</strong>
+                            <p>Kralja Petra 15<br>34000 Kragujevac<br>Srbija</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div>
+                            <strong>Telefon:</strong>
+                            <p>034/123-456<br>064/123-4567</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div>
+                            <strong>Email:</strong>
+                            <p>info@srecnesapice.rs</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div>
+                            <strong>Radno vreme:</strong>
+                            <p>Ponedeljak - Petak: 08:00 - 20:00<br>
+                            Subota: 09:00 - 15:00<br>
+                            Nedelja: 09:00 - 15:00<br>
+                            Hitni slučajevi: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kontakt-forma">
+                    <h3>Pošaljite nam poruku</h3>
+                    
+                    <div class="success-message" id="successMessage">
+                        Vaša poruka je uspešno poslata! Odgovorićemo vam u najkraćem roku.
+                    </div>
+
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="ime">Ime <span>*</span></label>
+                            <input type="text" id="ime" name="ime" required>
+                            <div class="error-message" id="imeError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prezime">Prezime <span>*</span></label>
+                            <input type="text" id="prezime" name="prezime" required>
+                            <div class="error-message" id="prezimeError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail adresa <span>*</span></label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lozinka">Lozinka <span>*</span></label>
+                            <input type="password" id="lozinka" name="lozinka" required>
+                            <div class="error-message" id="lozinkaError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="potvrdaLozinke">Potvrda lozinke <span>*</span></label>
+                            <input type="password" id="potvrdaLozinke" name="potvrdaLozinke" required>
+                            <div class="error-message" id="potvrdaLozinkeError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="poruka">Vaša poruka <span>*</span></label>
+                            <textarea id="poruka" name="poruka" required></textarea>
+                            <div class="error-message" id="porukaError"></div>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Pošalji poruku</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kontakt informacije</h3>
+                    <ul>
+                        <li>📍 Kralja Petra 15, Kragujevac</li>
+                        <li>📞 034/123-456</li>
+                        <li>📱 064/123-4567</li>
+                        <li>✉️ info@srecnesapice.rs</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Radno vreme</h3>
+                    <ul>
+                        <li>Ponedeljak - Petak: 08:00 - 20:00</li>
+                        <li>Subota: 09:00 - 15:00</li>
+                        <li>Nedelja: 09:00 - 15:00</li>
+                        <li>Hitni slučajevi: 24/7</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <div class="quick-links">
+                        <h4>Najčešće posećene stranice</h4>
+                        <ul>
+                            <li><a href="usluge.html">Usluge</a></li>
+                            <li><a href="kontakt.html">Kontakt</a></li>
+                            <li><a href="galerija.html">Galerija</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Veterinarska ordinacija "Srećne Šapice". Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById('contactForm');
+        
+        function validateEmail(email) {
+            const emailRegex = /^[a-zA-Z0-9]+([.][a-zA-Z0-9]+)*@[a-zA-Z0-9]+([.][a-zA-Z0-9]+)*\.[a-zA-Z]{2,}$/;
+            return emailRegex.test(email);
+        }
+
+        function validatePassword(password) {
+            if (password.length < 6) {
+                return false;
+            }
+            const hasUpperCase = /[A-Z]/.test(password);
+            const hasNumber = /[0-9]/.test(password);
+            return hasUpperCase && hasNumber;
+        }
+
+        function showError(fieldId, message) {
+            const errorElement = document.getElementById(fieldId + 'Error');
+            const inputElement = document.getElementById(fieldId);
+            
+            errorElement.textContent = message;
+            errorElement.classList.add('show');
+            inputElement.classList.add('error');
+        }
+
+        function hideError(fieldId) {
+            const errorElement = document.getElementById(fieldId + 'Error');
+            const inputElement = document.getElementById(fieldId);
+            
+            errorElement.classList.remove('show');
+            inputElement.classList.remove('error');
+        }
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+
+            ['ime', 'prezime', 'email', 'lozinka', 'potvrdaLozinke', 'poruka'].forEach(field => {
+                hideError(field);
+            });
+
+            const ime = document.getElementById('ime').value.trim();
+            if (ime === '') {
+                showError('ime', 'Ime je obavezno polje!');
+                isValid = false;
+            }
+
+            const prezime = document.getElementById('prezime').value.trim();
+            if (prezime === '') {
+                showError('prezime', 'Prezime je obavezno polje!');
+                isValid = false;
+            }
+
+            const email = document.getElementById('email').value.trim();
+            if (email === '') {
+                showError('email', 'E-mail adresa je obavezna!');
+                isValid = false;
+            } else if (!validateEmail(email)) {
+                showError('email', 'E-mail adresa nije ispravna!');
+                isValid = false;
+            }
+
+            const lozinka = document.getElementById('lozinka').value;
+            if (lozinka === '') {
+                showError('lozinka', 'Lozinka je obavezna!');
+                isValid = false;
+            } else if (!validatePassword(lozinka)) {
+                showError('lozinka', 'Lozinka nije ispravno uneta!');
+                isValid = false;
+            }
+
+            const potvrdaLozinke = document.getElementById('potvrdaLozinke').value;
+            if (potvrdaLozinke === '') {
+                showError('potvrdaLozinke', 'Potvrda lozinke je obavezna!');
+                isValid = false;
+            } else if (lozinka !== potvrdaLozinke) {
+                showError('potvrdaLozinke', 'Lozinke se ne poklapaju!');
+                isValid = false;
+            }
+
+            const poruka = document.getElementById('poruka').value.trim();
+            if (poruka === '') {
+                showError('poruka', 'Poruka je obavezna!');
+                isValid = false;
+            }
+
+            if (isValid) {
+                document.getElementById('successMessage').classList.add('show');
+                form.reset();
+                
+                setTimeout(function() {
+                    document.getElementById('successMessage').classList.remove('show');
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>
